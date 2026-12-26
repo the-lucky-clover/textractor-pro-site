@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://the-lucky-clover.github.io/textractor-pro-site/sitemap.xml
