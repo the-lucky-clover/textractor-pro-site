@@ -16,3 +16,46 @@
 .footer .brand .brand-mark{width:160px}
 @media(max-width:650px){.brand .brand-mark{width:162px}.footer .brand .brand-mark{width:150px}.masthead .brand{gap:5px}.brand .brand-pro{font-size:9px;padding:5px 6px}}
 @media(prefers-reduced-motion:reduce){.masthead .brand-mark::after{display:none;animation:none!important}}
+
+/* Mineral laboratory direction: original scientific-grid motifs, chalk typography,
+   quiet oxidized-green surfaces and precise instrument-like outlines. */
+:root{--ink:#f0f2e7;--muted:#b4c4af;--subtle:#89a18a;--green:#c6ef9c;--base:#080d09;--panel:#101c12;--border:#314936;--radius:20px}
+body{background-color:#080d09;background-image:radial-gradient(ellipse at 76% 2%,#36583b57 0,transparent 33%),radial-gradient(ellipse at 16% 29%,#132b1a80 0,transparent 34%),linear-gradient(90deg,#b3e6a008 1px,transparent 1px),linear-gradient(0deg,#b3e6a008 1px,transparent 1px);background-size:auto,auto,36px 36px,36px 36px;background-attachment:scroll}
+.masthead{background:linear-gradient(120deg,#0b120cee,#101c13ef 64%,#122618ed);border-bottom:1px solid #4b6544;box-shadow:0 4px 22px #03080366;position:relative}
+.masthead::before{content:"";position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#80b76166 18%,#c6ef9c55 31%,#283d2b00 62%);pointer-events:none}
+.brand .brand-mark{background:#0d100b;box-shadow:0 0 0 1px #47664765,0 2px 12px #0008}
+.hero{position:relative}
+.hero h1{font-weight:700;letter-spacing:-.055em;color:#f2f1e5}
+.hero h1 span{color:#c9ef99;text-shadow:0 0 24px #b4e47a23}
+.eyebrow{color:#c6ef9c;letter-spacing:.16em}
+.eyebrow:before{border-radius:0;background:#d3f2a8;box-shadow:0 0 14px #a9e48080}
+.stage{border:1px solid #5b7952;background:linear-gradient(150deg,#304437,#15261a 55%,#0c1710);box-shadow:inset 0 1px 0 #9dd99030,0 24px 62px #020702a0,0 0 42px #8fc95a12}
+.stage-top{color:#d2e4c5;letter-spacing:.13em}
+.dots i{border-radius:1px;box-shadow:inset 0 1px 1px #cceeae26}
+.caption{border-top:1px solid #8fc48322;margin-top:.55rem;padding-top:.65rem}
+.cta{border-radius:8px;background:linear-gradient(135deg,#d1f3a8,#a9da80);box-shadow:inset 0 1px 0 #e1ffcd,0 8px 26px #8ac8541d;border:1px solid #c5e99b;font-weight:740}
+.cta:hover{background:#d6f6b8}
+.cta.secondary{border:1px solid #526d4e;background:#111e14b0;box-shadow:inset 0 1px 0 #9cc48412;color:#cfdbc5}
+.cta.secondary:hover{background:#213a22;color:#f0f5e6}
+.proof-strip{border-radius:10px;border-color:#4a6544;background:#4a6544;box-shadow:0 13px 32px #0003}
+.proof{background:linear-gradient(150deg,#14241a,#0b150e);position:relative}
+.proof:after{content:"";position:absolute;inset:8px 8px auto auto;width:9px;height:9px;border-top:1px solid #b2cf825a;border-right:1px solid #b2cf825a;pointer-events:none}
+.ico{width:40px;height:40px;border-radius:2px;border-color:#90be6c;background:linear-gradient(145deg,#335d24,#192d19);color:#dbf4b5;box-shadow:inset 0 0 0 2px #0d170f66,0 0 12px #8bc25b17;font-size:.93rem;font-weight:700}
+.section+.section{border-color:#6c946f46}
+.tile{border-color:#46613e;background:linear-gradient(145deg,#203824ed,#101f13 56%,#0d1710);box-shadow:inset 0 1px 0 #a8d1811d,0 10px 26px #0004}
+.tile::before{content:"";position:absolute;right:12px;top:12px;width:42px;height:42px;background-image:linear-gradient(90deg,#bce59635 1px,transparent 1px),linear-gradient(0deg,#bce59635 1px,transparent 1px);background-size:14px 14px;opacity:.5;mask-image:linear-gradient(135deg,transparent,#000);pointer-events:none}
+.tile .tile-label{display:inline-block;padding:.28rem .45rem;background:#18331b;color:#d1ecb1;border:1px solid #71905477;border-radius:2px;letter-spacing:.1em}
+.tile h3{color:#f1f2e7}
+.tile-img{border-radius:9px;border-color:#58734f}
+.badge{border-radius:3px;background:#1b2d18;border-color:#668957;color:#d8e9cb}
+.steps .step{border-top:1px solid #688460}
+.pricing{border:1px solid #6c8e58;border-radius:20px;background:radial-gradient(ellipse at 92% 12%,#6c9c3d3b,transparent 62%),linear-gradient(135deg,#233e24,#101c13 65%,#102014);box-shadow:inset 0 1px 0 #c6e4a02a,0 12px 32px #0005}
+.price-card{border:1px solid #8bb06c;border-radius:9px;background:#14251aee;box-shadow:inset 0 0 0 3px #101b13,0 0 26px #80bf5110}
+.price{color:#d0f2a5;text-shadow:0 0 22px #c6ef9c20}
+.faq details{border-color:#56764e66}
+.note-box{background:#1c321d;border-color:#75905d;border-radius:8px;color:#e0ecd6}
+.support-stack details{border-color:#46623e;border-radius:9px;background:#122317}
+.legal h1,.section-head h2,.section-title{color:#f1f1e5}
+.legal nav a{border-color:#9cc16b}
+.footer{border-color:#52714c;background:#0a140d94}
+@media(max-width:650px){body{background-size:auto,auto,30px 30px,30px 30px}.tile{border-radius:14px}.proof-strip{border-radius:8px}.pricing{border-radius:14px}.ico{width:35px;height:35px}.tile::before{width:28px;height:28px;background-size:14px 14px}}
